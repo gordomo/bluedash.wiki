@@ -2,7 +2,7 @@ Docker config files
 
 docker-compose.yml:
 
-version: '3'
+`version: '3'
 services:
   www:
     build: .
@@ -45,7 +45,7 @@ services:
       PMA_PASSWORD: password1234
       UPLOAD_LIMIT: 640M
 volumes:
-   persistent:
+   persistent:`
 
 
 
@@ -54,7 +54,7 @@ volumes:
 
 
 Dockerfile:
-FROM php:7.3-apache
+`FROM php:7.3-apache
 RUN docker-php-ext-install mysqli \
 pdo pdo_mysql
 
@@ -79,6 +79,6 @@ COPY www/symfony.conf /etc/apache2/sites-available/symfony.conf
 RUN a2dissite 000-default.conf
 RUN a2ensite symfony.conf
 RUN rm -rf /var/lib/apt/lists/*
-RUN export PATH="$HOME/.symfony/bin:$PATH"
+RUN export PATH="$HOME/.symfony/bin:$PATH"`
 
 
